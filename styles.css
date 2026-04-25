@@ -1,0 +1,94 @@
+/* Web Typography inspired styling */
+:root {
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --color-bg: #fafafa;
+    --color-fg: #222;
+    --color-muted: #666;
+    --color-border: #ddd;
+    --color-primary: #0066cc;
+    --color-accent: #0099ff;
+}
+
+/* Fluid typography base */
+html {
+    font-size: 100%; /* 16px */
+}
+body {
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem); /* 16-18px */
+    line-height: 1.6;
+    font-family: var(--font-sans);
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    margin: 0;
+    padding: 2rem;
+}
+
+/* Headings */
+h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 1.25rem + 1.5vw, 2rem);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+th, td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+th {
+    background-color: var(--color-bg);
+    font-weight: 600;
+    font-family: var(--font-serif);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+}
+tbody tr:hover {
+    background-color: #f0f8ff;
+}
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+    th, td {
+        padding: 0.75rem;
+        font-size: 0.875rem;
+    }
+    h1 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Utility */
+footer {
+    margin-top: 3rem;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    text-align: center;
+}
